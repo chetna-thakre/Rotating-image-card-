@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.slider {
+    position: relative;
+    height: 500px;
+    width: 400px;
+    perspective: 150rem;
+   }
+
+.slide {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    backface-visibility: hidden;
+    transition: all 0.8s ease;
+}
+.slide img{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+}
+
+#s{
+    transform: rotateY(-180deg); 
+}
+.slider:hover .slide#f{
+    transform: rotateY(180deg);
+}
+.slider:hover .slide#s{
+    transform: rotateY(0deg);
+}
